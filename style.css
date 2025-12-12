@@ -1,0 +1,749 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #c19e57; -webkit-text-stroke: #c19e57; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #7cc8fd; -webkit-text-stroke: #7cc8fd; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #b4b4b4; -webkit-text-stroke: #b4b4b4; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #b4b4b4; -webkit-text-stroke: #b4b4b4; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2); min-height: 14.0px}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #497a34; -webkit-text-stroke: #497a34; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #3874c0; -webkit-text-stroke: #3874c0; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #a756a4; -webkit-text-stroke: #a756a4; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #cacf88; -webkit-text-stroke: #cacf88; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #b36a52; -webkit-text-stroke: #b36a52; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #97bb86; -webkit-text-stroke: #97bb86; background-color: #78a135; background-color: rgba(120, 161, 53, 0.2)}
+    span.s1 {font-kerning: none}
+    span.s2 {font-kerning: none; color: #b4b4b4; -webkit-text-stroke: 0px #b4b4b4}
+    span.s3 {font-kerning: none; color: #b36a52; -webkit-text-stroke: 0px #b36a52}
+    span.s4 {font-kerning: none; color: #7cc8fd; -webkit-text-stroke: 0px #7cc8fd}
+    span.s5 {font-kerning: none; color: #cacf88; -webkit-text-stroke: 0px #cacf88}
+    span.s6 {font-kerning: none; color: #97bb86; -webkit-text-stroke: 0px #97bb86}
+    span.s7 {font-kerning: none; color: #3874c0; -webkit-text-stroke: 0px #3874c0}
+    span.s8 {font-kerning: none; color: #bebebe; -webkit-text-stroke: 0px #bebebe}
+    span.s9 {font-kerning: none; color: #c19e57; -webkit-text-stroke: 0px #c19e57}
+    span.s10 {font-kerning: none; color: #a756a4; -webkit-text-stroke: 0px #a756a4}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">:root</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">--bg-color</span><span class="s2">: </span><span class="s3">#000000</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">--text-primary</span><span class="s2">: </span><span class="s3">#f5f5f7</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">--text-secondary</span><span class="s2">: </span><span class="s3">#86868b</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">--accent-blue</span><span class="s2">: </span><span class="s3">#2997ff</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">--glass-bg</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">30</span><span class="s1">, </span><span class="s6">30</span><span class="s1">, </span><span class="s6">30</span><span class="s1">, </span><span class="s6">0.7</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">--border-color</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">0.1</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">--font-stack</span><span class="s1">: </span><span class="s3">'Inter'</span><span class="s1">, -apple-system, BlinkMacSystemFont, </span><span class="s3">sans-serif</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p3"><span class="s7">*</span><span class="s1"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">margin</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">box-sizing</span><span class="s2">: </span><span class="s3">border-box</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">body</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background-color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--bg-color</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-family</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--font-stack</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">line-height</span><span class="s2">: </span><span class="s6">1.5</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">overflow-x</span><span class="s2">: </span><span class="s3">hidden</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">-webkit-font-smoothing</span><span class="s2">: </span><span class="s3">antialiased</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Navbar */</span></p>
+<p class="p1"><span class="s1">.navbar</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">fixed</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">space-between</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">20px</span><span class="s1"> </span><span class="s6">40px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.8</span><span class="s1">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">backdrop-filter</span><span class="s2">: </span><span class="s5">blur</span><span class="s2">(</span><span class="s6">20px</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">1000</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-bottom</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.logo</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">700</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1.2rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">-0.5px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav-links</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">list-style</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav-links</span><span class="s2"> </span><span class="s1">a</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.9rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">transition</span><span class="s2">: </span><span class="s3">color</span><span class="s2"> </span><span class="s6">0.3s</span><span class="s2"> </span><span class="s3">ease</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.nav-links</span><span class="s2"> </span><span class="s1">a:hover</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-primary-small</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#fff</span><span class="s2">;</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s2">: </span><span class="s3">#000</span><span class="s2"> </span><span class="s1">!important</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">8px</span><span class="s1"> </span><span class="s6">16px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">500</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-primary-small:hover</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#ddd</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Hero */</span></p>
+<p class="p1"><span class="s1">.hero</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100vh</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">overflow</span><span class="s2">: </span><span class="s3">hidden</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-align</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hero-bg</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">-1</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hero-bg</span><span class="s2"> </span><span class="s1">video</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">cover</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0.6</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">rotate</span><span class="s1">(</span><span class="s6">180deg</span><span class="s1">);</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* 180 degrees rotation */</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hero-bg</span><span class="s2"> </span><span class="s1">img</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">cover</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0.6</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">scale</span><span class="s1">(</span><span class="s6">1.1</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.overlay-gradient</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">linear-gradient</span><span class="s1">(</span><span class="s8">to</span><span class="s1"> </span><span class="s3">bottom</span><span class="s1">, </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.3</span><span class="s1">), </span><span class="s3">#000</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p7"><span class="s1">@keyframes</span><span class="s2"> </span><span class="s4">zoomOut</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>to {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">scale</span><span class="s1">(</span><span class="s6">1</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hero-content</span><span class="s2"> </span><span class="s1">h1</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">4.5rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">700</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">line-height</span><span class="s2">: </span><span class="s6">1.1</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">-2px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s2">: </span><span class="s1">linear-gradient</span><span class="s2">(</span><span class="s6">180deg</span><span class="s2">, </span><span class="s3">#fff</span><span class="s2">, </span><span class="s3">#aaa</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background-clip</span><span class="s2">: </span><span class="s3">text</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">-webkit-background-clip</span><span class="s2">: </span><span class="s3">text</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">-webkit-text-fill-color</span><span class="s2">: </span><span class="s3">transparent</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hero-content</span><span class="s2"> </span><span class="s1">p</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1.5rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">40px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">300</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-hero</span><span class="s2"> {</span></p>
+<p class="p9"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s2">: </span><span class="s1">inline-block</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">12px</span><span class="s1"> </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">30px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">transition</span><span class="s2">: </span><span class="s3">all</span><span class="s2"> </span><span class="s6">0.3s</span><span class="s2"> </span><span class="s3">ease</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-hero:hover</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#000</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-light</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#fff</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#000</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">border</span><span class="s1">: </span><span class="s3">none</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Sections General */</span></p>
+<p class="p1"><span class="s1">.section</span><span class="s2"> {</span></p>
+<p class="p10"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s2">: </span><span class="s1">100px</span><span class="s2"> </span><span class="s1">40px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.container</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">max-width</span><span class="s2">: </span><span class="s6">1200px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">margin</span><span class="s1">: </span><span class="s6">0</span><span class="s1"> </span><span class="s3">auto</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.eyebrow</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">block</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.8rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">600</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">2px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-transform</span><span class="s2">: </span><span class="s3">uppercase</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.center</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-align</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.center-text</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-align</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">60px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">3rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">-1px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p3"><span class="s9">h2</span><span class="s1"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">2.5rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">-1px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p3"><span class="s9">p</span><span class="s1"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">400</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* About */</span></p>
+<p class="p1"><span class="s1">.container-split</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">60px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.about-text</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">flex</span><span class="s1">: </span><span class="s6">1</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.about-image</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">flex</span><span class="s1">: </span><span class="s6">1</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.about-image</span><span class="s2"> </span><span class="s1">img</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">box-shadow</span><span class="s1">: </span><span class="s6">0</span><span class="s1"> </span><span class="s6">20px</span><span class="s1"> </span><span class="s6">40px</span><span class="s1"> </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.5</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Why */</span></p>
+<p class="p1"><span class="s1">.grid-3</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">grid</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s5">repeat</span><span class="s2">(</span><span class="s3">auto-fit</span><span class="s2">, </span><span class="s5">minmax</span><span class="s2">(</span><span class="s6">300px</span><span class="s2">, </span><span class="s6">1fr</span><span class="s2">));</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.card</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--glass-bg</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">40px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: transform </span><span class="s6">0.3s</span><span class="s1"> </span><span class="s3">ease</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.card:hover</span><span class="s2"> {</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s2">: </span><span class="s1">translateY</span><span class="s2">(</span><span class="s6">-5px</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">40</span><span class="s1">, </span><span class="s6">40</span><span class="s1">, </span><span class="s6">40</span><span class="s1">, </span><span class="s6">0.8</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.card</span><span class="s2"> </span><span class="s1">h3</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Work */</span></p>
+<p class="p1"><span class="s1">.gallery</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">grid</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s6">2fr</span><span class="s2"> </span><span class="s6">1fr</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-rows</span><span class="s2">: </span><span class="s6">300px</span><span class="s2"> </span><span class="s6">300px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-top</span><span class="s2">: </span><span class="s6">40px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gallery-item</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">overflow</span><span class="s2">: </span><span class="s3">hidden</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">cursor</span><span class="s1">: </span><span class="s3">pointer</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gallery-item.large</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-column</span><span class="s2">: </span><span class="s6">1</span><span class="s2"> / </span><span class="s6">2</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">grid-row</span><span class="s1">: </span><span class="s6">1</span><span class="s1"> / </span><span class="s6">3</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gallery-item</span><span class="s2"> </span><span class="s1">img</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.gallery-item</span><span class="s2"> </span><span class="s1">video</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.placeholder-box</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">contain</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Shows full video/image without cropping */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#000</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Black background for letterboxing */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: transform </span><span class="s6">0.5s</span><span class="s1"> </span><span class="s3">ease</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gallery-item:hover</span><span class="s2"> </span><span class="s1">img</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.gallery-item:hover</span><span class="s2"> </span><span class="s1">video</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">scale</span><span class="s1">(</span><span class="s6">1.05</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Hide default video controls */</span></p>
+<p class="p1"><span class="s1">video::-webkit-media-controls</span><span class="s2"> {</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s2">: </span><span class="s3">none</span><span class="s2"> </span><span class="s1">!important</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">video::-webkit-media-controls-start-playback-button</span><span class="s2"> {</span></p>
+<p class="p6"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s2">: </span><span class="s3">none</span><span class="s2"> </span><span class="s1">!important</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">video</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">pointer-events</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.overlay</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">bottom</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">linear-gradient</span><span class="s1">(</span><span class="s8">to</span><span class="s1"> </span><span class="s3">top</span><span class="s1">, </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.8</span><span class="s1">), </span><span class="s3">transparent</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: opacity </span><span class="s6">0.3s</span><span class="s1"> </span><span class="s3">ease</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gallery-item:hover</span><span class="s2"> </span><span class="s1">.overlay</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">1</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Gear */</span></p>
+<p class="p1"><span class="s1">.gear-bento</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">grid</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s6">2fr</span><span class="s2"> </span><span class="s6">1fr</span><span class="s2"> </span><span class="s6">1fr</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-rows</span><span class="s2">: </span><span class="s6">250px</span><span class="s2"> </span><span class="s6">250px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gear-item</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#000</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Reverted to black to match image backgrounds */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">flex-direction</span><span class="s2">: </span><span class="s3">column</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">flex-end</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">overflow</span><span class="s2">: </span><span class="s3">hidden</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Ensures images respect the border radius */</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.main-drone</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-column</span><span class="s2">: </span><span class="s6">1</span><span class="s2"> / </span><span class="s6">2</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">grid-row</span><span class="s1">: </span><span class="s6">1</span><span class="s1"> / </span><span class="s6">3</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.main-drone</span><span class="s2"> </span><span class="s1">img</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">cover</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.main-drone</span><span class="s2"> </span><span class="s1">.gear-info</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">bottom</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.box-item</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">flex-direction</span><span class="s2">: </span><span class="s3">column</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">flex-end</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gear-thumb</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">50%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">50%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">translate</span><span class="s1">(</span><span class="s6">-50%</span><span class="s1">, </span><span class="s6">-50%</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">80%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s3">auto</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: </span><span class="s3">all</span><span class="s1"> </span><span class="s6">0.5s</span><span class="s1"> </span><span class="s5">cubic-bezier</span><span class="s1">(</span><span class="s6">0.25</span><span class="s1">, </span><span class="s6">1</span><span class="s1">, </span><span class="s6">0.5</span><span class="s1">, </span><span class="s6">1</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hover-animate:hover</span><span class="s2"> </span><span class="s1">.gear-thumb</span><span class="s2"> {</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s2">: </span><span class="s1">translate</span><span class="s2">(</span><span class="s6">-50%</span><span class="s2">, </span><span class="s6">-55%</span><span class="s2">) </span><span class="s1">scale</span><span class="s2">(</span><span class="s6">1.1</span><span class="s2">) </span><span class="s1">rotate</span><span class="s2">(</span><span class="s6">-5deg</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.gear-details</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">2</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.box-item</span><span class="s2"> </span><span class="s1">h4</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1.2rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">5px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#fff</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Footer */</span></p>
+<p class="p1"><span class="s1">footer</span><span class="s2"> {</span></p>
+<p class="p10"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s2">: </span><span class="s1">100px</span><span class="s2"> </span><span class="s1">40px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-align</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#050505</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-top</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.footer-content</span><span class="s2"> </span><span class="s1">h2</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">4rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.socials</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-top</span><span class="s2">: </span><span class="s6">40px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">30px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.socials</span><span class="s2"> </span><span class="s1">a</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.9rem</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.socials</span><span class="s2"> </span><span class="s1">a:hover</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#fff</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.copyright</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-top</span><span class="s2">: </span><span class="s6">60px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.8rem</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0.5</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Responsive */</span></p>
+<p class="p2"><span class="s10">@media</span><span class="s2"> (</span><span class="s1">max-width</span><span class="s2">: </span><span class="s6">768px</span><span class="s2">) {</span></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.container-split</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">flex-direction</span><span class="s2">: </span><span class="s3">column</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.hero-content</span><span class="s2"> </span><span class="s1">h1</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">font-size</span><span class="s1">: </span><span class="s6">3rem</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.gallery</span><span class="s2">,</span></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.gear-bento</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s6">1fr</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">grid-template-rows</span><span class="s2">: </span><span class="s3">auto</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.gallery-item.large</span><span class="s2">,</span></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.main-drone</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">grid-column</span><span class="s1">: </span><span class="s3">auto</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">grid-row</span><span class="s1">: </span><span class="s3">auto</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">300px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Animation Classes */</span></p>
+<p class="p1"><span class="s1">.hidden</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s2">: </span><span class="s1">translateY</span><span class="s2">(</span><span class="s6">30px</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">transition</span><span class="s2">: </span><span class="s3">all</span><span class="s2"> </span><span class="s6">0.8s</span><span class="s2"> </span><span class="s3">ease</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.show</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">1</span><span class="s1">;</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s2">: </span><span class="s1">translateY</span><span class="s2">(</span><span class="s6">0</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Sound Toggle Button */</span></p>
+<p class="p1"><span class="s1">.sound-btn</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">bottom</span><span class="s1">: </span><span class="s6">25px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">right</span><span class="s1">: </span><span class="s6">25px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.3</span><span class="s1">);</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Very subtle background */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">border</span><span class="s1">: </span><span class="s3">none</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">50%</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">32px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Smaller size */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">32px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">cursor</span><span class="s1">: </span><span class="s3">pointer</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">10</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">transition</span><span class="s2">: </span><span class="s3">all</span><span class="s2"> </span><span class="s6">0.3s</span><span class="s2"> </span><span class="s3">ease</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">backdrop-filter</span><span class="s2">: </span><span class="s5">blur</span><span class="s2">(</span><span class="s6">4px</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">0.8</span><span class="s1">);</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Slightly transparent icon */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.sound-btn:hover</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">0.2</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#fff</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s1">: </span><span class="s5">scale</span><span class="s1">(</span><span class="s6">1.05</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.sound-btn</span><span class="s2"> </span><span class="s1">svg</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">16px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Smaller icon */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">16px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Specific positioning for Hero button */</span></p>
+<p class="p1"><span class="s1">.hero</span><span class="s2"> </span><span class="s1">.sound-btn</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">bottom</span><span class="s1">: </span><span class="s3">auto</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">100px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Position below the fixed navbar */</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.hidden-icon</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">none</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* See More Button */</span></p>
+<p class="p1"><span class="s1">.btn-see-more</span><span class="s2"> {</span></p>
+<p class="p9"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s2">: </span><span class="s1">inline-block</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">500</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">transition</span><span class="s2">: </span><span class="s3">all</span><span class="s2"> </span><span class="s6">0.3s</span><span class="s2"> </span><span class="s3">ease</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">10px</span><span class="s1"> </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">border</span><span class="s1">: </span><span class="s6">1px</span><span class="s1"> </span><span class="s3">solid</span><span class="s1"> </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">0.1</span><span class="s1">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">30px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">255</span><span class="s1">, </span><span class="s6">0.05</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.btn-see-more:hover</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#fff</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#000</span><span class="s1">;</span></p>
+<p class="p8"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s4">transform</span><span class="s2">: </span><span class="s1">translateX</span><span class="s2">(</span><span class="s6">5px</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Portfolio Grid (Instagram Style) */</span></p>
+<p class="p1"><span class="s1">.portfolio-grid</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">grid</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s5">repeat</span><span class="s2">(</span><span class="s6">3</span><span class="s2">, </span><span class="s6">1fr</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">gap</span><span class="s1">: </span><span class="s6">3px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Minimal gap like Instagram */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-top</span><span class="s2">: </span><span class="s6">40px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.portfolio-item</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">padding-bottom</span><span class="s2">: </span><span class="s6">100%</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Square (1:1) Aspect Ratio */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">#000</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">overflow</span><span class="s2">: </span><span class="s3">hidden</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.portfolio-item</span><span class="s2"> </span><span class="s1">video</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">cover</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">pointer-events</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Already handling controls via global rule, but ensuring */</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p2"><span class="s10">@media</span><span class="s2"> (</span><span class="s1">max-width</span><span class="s2">: </span><span class="s6">768px</span><span class="s2">) {</span></p>
+<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">.portfolio-grid</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">grid-template-columns</span><span class="s2">: </span><span class="s5">repeat</span><span class="s2">(</span><span class="s6">2</span><span class="s2">, </span><span class="s6">1fr</span><span class="s2">);</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">/* 2 cols on mobile? Or keep 3? Instagram keeps 3 usually. Let's stick to 3 or 2. */</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">/* Actually 3 is fine even on mobile for grid view */</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Lightbox Modal */</span></p>
+<p class="p1"><span class="s1">.lightbox</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">fixed</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">left</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.95</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">2000</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">flex</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">justify-content</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">align-items</span><span class="s2">: </span><span class="s3">center</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">0</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">pointer-events</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: opacity </span><span class="s6">0.3s</span><span class="s1"> </span><span class="s3">ease</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.lightbox.active</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">opacity</span><span class="s1">: </span><span class="s6">1</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">pointer-events</span><span class="s2">: </span><span class="s3">auto</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.lightbox-content</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">relative</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">80vh</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">aspect-ratio</span><span class="s2">: </span><span class="s6">9</span><span class="s2"> / </span><span class="s6">16</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">max-width</span><span class="s2">: </span><span class="s6">90vw</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.lightbox-content</span><span class="s2"> </span><span class="s1">video</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">height</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">object-fit</span><span class="s2">: </span><span class="s3">cover</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">box-shadow</span><span class="s1">: </span><span class="s6">0</span><span class="s1"> </span><span class="s6">10px</span><span class="s1"> </span><span class="s6">30px</span><span class="s1"> </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0</span><span class="s1">, </span><span class="s6">0.5</span><span class="s1">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">#lightbox-close</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">top</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">right</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">border</span><span class="s1">: </span><span class="s3">none</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#fff</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">3rem</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">cursor</span><span class="s1">: </span><span class="s3">pointer</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">z-index</span><span class="s1">: </span><span class="s6">2001</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">line-height</span><span class="s2">: </span><span class="s6">1</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Position sound button in lightbox */</span></p>
+<p class="p1"><span class="s1">#lightbox-sound-btn</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">bottom</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">right</span><span class="s1">: </span><span class="s6">20px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">position</span><span class="s2">: </span><span class="s3">absolute</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1">/* Contact Page */</span></p>
+<p class="p1"><span class="s1">.contact-page</span><span class="s2"> {</span></p>
+<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">/* Adjusted padding to center vertically better or just pushing down from nav */</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">padding-top</span><span class="s2">: </span><span class="s6">150px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-info</span><span class="s2"> </span><span class="s1">h1</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">3.5rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-details</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-top</span><span class="s2">: </span><span class="s6">40px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-item</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">30px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-item</span><span class="s2"> </span><span class="s1">.label</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">block</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.8rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-transform</span><span class="s2">: </span><span class="s3">uppercase</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">letter-spacing</span><span class="s2">: </span><span class="s6">1px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">5px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-item</span><span class="s2"> </span><span class="s1">.value</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1.2rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-weight</span><span class="s2">: </span><span class="s6">500</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.social-links-contact</span><span class="s2"> </span><span class="s1">a</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">block</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1.1rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-primary</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">text-decoration</span><span class="s2">: </span><span class="s3">none</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.social-links-contact</span><span class="s2"> </span><span class="s1">a:hover</span><span class="s2">, </span><span class="s1">.contact-item</span><span class="s2"> </span><span class="s1">.value:hover</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--accent-blue</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.contact-form-container</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">background</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--glass-bg</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">40px</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">20px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">label</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">display</span><span class="s1">: </span><span class="s3">block</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">margin-bottom</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">0.9rem</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">color</span><span class="s2">: </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--text-secondary</span><span class="s2">);</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">input</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">textarea</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">select</span><span class="s2"> {</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">width</span><span class="s1">: </span><span class="s6">100%</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">padding</span><span class="s1">: </span><span class="s6">15px</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">background</span><span class="s1">: </span><span class="s5">rgba</span><span class="s1">(</span><span class="s6">0</span><span class="s1">,</span><span class="s6">0</span><span class="s1">,</span><span class="s6">0</span><span class="s1">,</span><span class="s6">0.3</span><span class="s1">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border</span><span class="s2">: </span><span class="s6">1px</span><span class="s2"> </span><span class="s3">solid</span><span class="s2"> </span><span class="s5">var</span><span class="s2">(</span><span class="s1">--border-color</span><span class="s2">);</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-radius</span><span class="s2">: </span><span class="s6">10px</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">color</span><span class="s1">: </span><span class="s3">#fff</span><span class="s1">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-family</span><span class="s2">: </span><span class="s3">inherit</span><span class="s2">;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">font-size</span><span class="s2">: </span><span class="s6">1rem</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">outline</span><span class="s1">: </span><span class="s3">none</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s4">transition</span><span class="s1">: border-color </span><span class="s6">0.3s</span><span class="s1"> </span><span class="s3">ease</span><span class="s1">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">input:focus</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">textarea:focus</span><span class="s2">,</span></p>
+<p class="p1"><span class="s1">.form-group</span><span class="s2"> </span><span class="s1">select:focus</span><span class="s2"> {</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">border-color</span><span class="s2">: </span><span class="s3">#fff</span><span class="s2">;</span></p>
+<p class="p3"><span class="s1">}</span></p>
+</body>
+</html>
